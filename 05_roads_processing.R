@@ -141,4 +141,4 @@ View(as.data.frame(road_input))
 
   
 # Export into layer format to be accessed by qGIS (gpkg has better handling) and by AccessMod (only reads shp)
-writeVector(road_input, paste0(dir,"am_input/hf_paho_54034.shp"), overwrite=T)
+writeVector(road_input, paste0(dir,"am_input/roads_54034.shp"), overwrite=T)
